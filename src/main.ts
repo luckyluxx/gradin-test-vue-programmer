@@ -1,12 +1,13 @@
 import { createApp } from 'vue'
-import { createPinia } from 'pinia'
 import './style.css'
 import '@/plugins/dayjs' // use dayjs
-import App from './App.vue'
+import App from '@/App.vue'
+import { router } from '@/plugins/route/router'
+import { piniaInstance } from '@/plugins/pinia'
 
 const app = createApp(App)
-const pinia = createPinia()
 
-app.use(pinia)
+app.use(router)
+app.use(piniaInstance)
 
 app.mount('#app')

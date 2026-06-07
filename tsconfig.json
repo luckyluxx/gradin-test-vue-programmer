@@ -22,13 +22,16 @@
          ],
       }
    },
+   "exclude": [
+      "node_modules",
+      "dist"
+   ],
    "include": [
       "src/**/*.ts",
       "src/**/*.d.ts",
       "src/**/*.tsx",
       "src/**/*.vue",
       "*.d.ts",
-      "*.ts",
    ],
    "references": [
       {
