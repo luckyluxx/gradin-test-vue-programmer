@@ -4,7 +4,7 @@
       "baseUrl": ".",
       "useDefineForClassFields": true,
       "module": "ESNext",
-      "moduleResolution": "Node",
+      "moduleResolution": "bundler",
       "strict": true,
       "jsx": "preserve",
       "resolveJsonModule": true,
@@ -26,7 +26,9 @@
       "src/**/*.ts",
       "src/**/*.d.ts",
       "src/**/*.tsx",
-      "src/**/*.vue"
+      "src/**/*.vue",
+      "*.d.ts",
+      "*.ts",
    ],
    "references": [
       {

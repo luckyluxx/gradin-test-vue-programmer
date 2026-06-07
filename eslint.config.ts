@@ -32,7 +32,8 @@ export default defineConfig([
       parserOptions: {
         extraFileExtensions: ['.vue'],
         parser: tseslint.parser,
-        project: './tsconfig.json'
+        projectService: true,
+        allowDefaultProject: ["vite.config.ts", "eslint.config.js"]
       }
     }
   },
